@@ -1,0 +1,70 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.video{
+    top: 0;
+    left: 0;
+    position: fixed;
+    object-fit: cover;
+    filter: blur(3px);
+    z-index: -1;
+    height: 100vh;
+    width: 100vw;
+}
+
+.content{
+    font-size:18px;
+    background-color: rgba(177, 156, 217,0.5);
+    width: 400px; 
+    height:300px;
+    border-radius: 20px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: fadeInScale 1s ease-out;
+}
+
+@keyframes fadeInScale {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+}
+.ribbon{
+    height: 25px;
+    width: 100%;
+    background-color: rgba(255, 0, 0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-left: 10px;
+    /* border-radius: 3px; */
+    background: linear-gradient(to right, #8e44ad, #c0392b); /* Richer gradient */
+    border-radius: 8px; /* Softer, more modern look */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Gives it depth */
+    letter-spacing: 1px; /* Makes the text look more sophisticated */
+    font-weight: 500;
+ }
+ .ribbon:hover {
+    transform: scale(1.03); /* Subtle growth on hover */
+    background: linear-gradient(to right, #a569bd, #d94d3f); /* Gets slightly brighter */
+    transition: 0.3s;
+}
+.ribbon::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 60px;
+    background: #8e44ad;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+.heading{
+    margin-top: -65px;
+}

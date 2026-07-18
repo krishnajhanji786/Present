@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+    <div class="gift">
+        <video src="./Background.mp4" class="video" autoplay loop muted playsinline></video>
+        <div class="content">
+            <div class="heading">
+                <p>Hey Twin, Got something for yaa... Pull the Ribbon</p>
+            </div>
+            <div class="ribbon" onclick="pullRibbon()"></div>
+        </div>
+    </div>
+</body>
+<script>
+    function pullRibbon() {
+        const ribbon = document.querySelector('.ribbon');
+
+        // Slide the ribbon up to reveal the letter
+        ribbon.style.transform = "translateY(-100%)";
+
+        // Redirect after the animation completes (600ms matches CSS)
+        setTimeout(function () {
+            window.location.href = "gift.html";
+        }, 600);
+    }
+</script>
+
+</html>

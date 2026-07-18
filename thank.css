@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    padding: 0;
+    max-height: 100vh;
+    overflow: hidden;
+}
+
+.thank {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 35px;
+    min-height: 100vh;
+    background-color: rgb(250, 240, 250);
+}
+
+.message {
+    color: black;
+    height: 180px;
+    width: 100%;
+    max-width: 350px;
+    background-color: #B19CD9;
+    padding: 20px;
+    border-radius: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.button {
+    border-radius: 10px;
+    padding: 8px 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    animation: pulse 2s infinite;
+
+}
+
+.button:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.image{
+    height: 210px;
+    width: 210px;
+    border:1px solid #B19CD9;
+    padding: 10px;
+    margin-left: 10px;
+}
+
+.describe{
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(177, 156, 217,0.6);
+    width: 100%;
+    margin: 20px;
+    gap: 40px;
+}
+.text{
+    background-color: lavender;
+    padding: 5px;
+    border-radius: 5px;
+}
+.gallery{
+    display: flex;
+    border: 2px solid rgb(177, 156, 217);
+    height: 100%;
+    width: 100%;
+}
+.head{
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.head p{
+    background-color: lavender;
+    padding: 5px;
+}
+.explain{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+.video{
+    top: 0;
+    left: 0;
+    position: fixed;
+    object-fit: cover;
+    filter: blur(3px);
+    z-index: -1;
+    height: 100vh;
+    width: 100vw;
+}

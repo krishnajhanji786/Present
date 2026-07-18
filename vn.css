@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.video {
+    top: 0;
+    left: 0;
+    position: fixed;
+    object-fit: cover;
+    filter: blur(3px);
+    z-index: -1;
+    height: 100vh;
+    width: 100vw;
+}
+
+.note {
+    margin: 0 auto;
+    margin-top: 18%;
+    /* display: flex;
+    flex-direction: column;
+    gap: 20px; */
+}
+
+.audio {
+    background-color: rgba(255, 255, 255, 0.15);
+    height: 80px;
+    width: 400px;
+    padding-left: 10px;
+    padding-top: 20px;
+    border-radius: 10px;
+    border-radius: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 25px 35px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-size: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: slideupfade 1.2s ease-out forwards;
+
+}
+
+@keyframes slideupfade {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.retry {
+    background-color: rgba(255, 255, 255, 0.15);
+    height: 80px;
+    width: 400px;
+    padding-left: 10px;
+    padding-top: 20px;
+    border-radius: 10px;
+    border-radius: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 25px 35px;
+    color: white;
+    font-size: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: slideupfade 1.2s ease-out forwards;
+    text-align: center;
+}
+
+#button {
+    border-radius: 30px;
+    padding: 10px;
+    cursor: pointer;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+#button:hover {
+    background-color: white;
+    color: black;
+}
+
+.image {
+    /* top: 0;
+    left: 0; */
+    position: relative;
+    z-index: 1;
+}
+
+.word {
+    background-color: rgb(230, 116, 116);
+    width: 100%;
+    min-height: 180px;
+    max-width: 500px;
+    min-width: 380px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.btn1 {
+    border-radius: 30px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.force {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.btn1:hover {
+    color: #000000;
+    background-color: #ffcc00
+}
+
+/* Groups the emoji and the meter together */
+.emoji-and-meter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* The empty background container for the meter */
+.meter-box {
+    width: 25px;
+    height: 120px;
+    /* Adjust height to match your emoji */
+    background-color: #f0f0f0;
+    border: 3px solid #1a1a1a;
+    border-radius: 15px;
+
+    /* These two lines make the fill start from the bottom! */
+    display: flex;
+    align-items: flex-end;
+
+    overflow: hidden;
+    /* Keeps the inside color from spilling out the rounded corners */
+}
+
+/* The actual color that rises */
+.meter-fill {
+    width: 100%;
+    height: 0%;
+    /* Starts empty */
+    background: linear-gradient(to top, #ffcc00, #ff5722, #d32f2f);
+    /* Yellow to Orange to Red */
+
+    /* Runs the 'riseUp' animation over 4 seconds, and stays full at the end ('forwards') */
+    animation: riseUp 4s forwards ease-in-out;
+}
+
+/* The animation logic for the rising meter */
+@keyframes riseUp {
+    0% {
+        height: 0%;
+    }
+
+    100% {
+        height: 100%;
+    }
+}
+
+/* Optional: Make the emoji shake continuously! */
+.shake-emoji {
+    animation: shaking 0.4s infinite;
+}
+
+@keyframes shaking {
+    0% {
+        transform: translate(1px, 1px) rotate(0deg);
+    }
+
+    25% {
+        transform: translate(-1px, -2px) rotate(-1deg);
+    }
+
+    50% {
+        transform: translate(-3px, 0px) rotate(1deg);
+    }
+
+    75% {
+        transform: translate(3px, 2px) rotate(0deg);
+    }
+
+    100% {
+        transform: translate(1px, -1px) rotate(1deg);
+    }
+}
+
+.next {
+    border-radius: 30px;
+    padding: 10px;
+    cursor: pointer;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    animation: slideupfade 1.2s ease-out forwards;
+    margin-top: 10px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.next:hover {
+    background-color: white;
+    color: black;
+        transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
